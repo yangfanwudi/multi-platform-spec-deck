@@ -6,9 +6,9 @@
 - **11 页可编辑成稿**：[examples/三端设计规范对比.pptx](./examples/三端设计规范对比.pptx)
 - **大白话速查表**：[examples/三端设计规范对比速查.md](./examples/三端设计规范对比速查.md)
 
-![P01 封面预览](./previews/01.png)
-![P09 三方对比擂台](./previews/09.png)
-![P11 开源高星作业地图](./previews/11.png)
+![P01 封面预览](https://cdn.jsdelivr.net/gh/yangfanwudi/multi-platform-spec-deck@cbd8e5891acea9bc196dff5920071f61acc308b5/previews/01.png)
+![P09 三方对比擂台](https://cdn.jsdelivr.net/gh/yangfanwudi/multi-platform-spec-deck@cbd8e5891acea9bc196dff5920071f61acc308b5/previews/09.png)
+![P11 开源高星作业地图](https://cdn.jsdelivr.net/gh/yangfanwudi/multi-platform-spec-deck@cbd8e5891acea9bc196dff5920071f61acc308b5/previews/11.png)
 
 ## 目录结构
 
